@@ -10,11 +10,11 @@ notes, to /output/entry.txt. Deterministic: the same text every run.
 import os
 
 RECIPE = """DIY Sauvage-Inspired EDP — 50 mL, 20% concentrate
-TOP: Calabrian bergamot 8% (4.0 mL). HEART: lavender 4% (2.0 mL), Sichuan pepper 1.5% (0.75 mL), star anise 0.7% (0.35 mL). BASE: ambroxan 3% (1.5 g), vanilla absolute 2.8% (1.4 mL). Dilute in perfumer's alcohol 80% (40 mL).
+TOP: Calabrian bergamot 8% (4.0 mL). HEART: lavender 4% (2.0 mL), Sichuan pepper 1.5% (0.75 mL), star anise 0.7% (0.35 mL). BASE: ambroxan 3% (1.5 g), vanilla absolute 2.8% (1.4 mL). Dilute to 50 mL with 96% perfumer's alcohol (40 mL = 80% of formula).
 1. Dissolve ambroxan in the alcohol in a dark glass bottle.
 2. Add vanilla, then lavender, pepper and anise, bergamot last; stir 1 min.
 3. Macerate sealed, dark and cool for 4 weeks; shake twice a week.
-4. Chill 24 h, filter through a coffee filter, bottle.
+4. Chill 24 h, filter through a coffee filter, bottle; rest 48 h, shake before use.
 SAFETY: patch-test 24 h on inner forearm before skin use; alcohol is flammable — no open flame, ventilate well; store dark, cool, away from children."""
 
 OUTPUT_PATH = "/output/entry.txt"
